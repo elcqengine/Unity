@@ -1,4 +1,4 @@
-# RS485-Interface-for-Sun-GTIL2-1000/2000
+# fictional
 RS485 Modbus Interface for SUN GTIL2-1000/2000 MPPT inverter:
 ---------------------------------------------------------
 UPDATE 18.08.2022: The RS485 Interface pcb now works for the SUN GTIL2-2000 version, too. 
@@ -258,7 +258,7 @@ Modbus Master to test RS485 interface pcb for GTIL2 Sun 1000/2000 Inverter
 This code is for a Modbus Master to test the RS485 GTIL2 interface PCB.
 It is NOT the code for the RS485 interface PCB
 
-Detailed description and screenshots: https://github.com/trucki-eu/RS485-Interface-for-Sun-GTIL2-1000#arduino
+Detailed description and screenshots: https://github.com/trucki-eu/fictional#arduino
 
 Uncomment "AltSoftSerial"  lines for ATMega328P boards and
           "SoftwareSerial" lines for ESP8266 boards
@@ -481,7 +481,7 @@ After you have flashed the ESPHome configuration to your device you can create a
 
 Controlling the SUN GTIL2 with Tasmota:
 ---------------------------------------
-Tasmota recently got a [*Modbus Bridge*](https://github.com/tasmota/docs/blob/development/docs/Modbus-Bridge.md) which we can use to communicate with the RS485 interface pcb. For ESP8266 Tasmota needs to be compiled with Modbus bridge support. You can download a ESP8266 Tasmota firmware with Modbus support [*here*](https://github.com/trucki-eu/RS485-Interface-for-Sun-GTIL2-1000/tree/main/code/tasmota/).
+Tasmota recently got a [*Modbus Bridge*](https://github.com/tasmota/docs/blob/development/docs/Modbus-Bridge.md) which we can use to communicate with the RS485 interface pcb. For ESP8266 Tasmota needs to be compiled with Modbus bridge support. You can download a ESP8266 Tasmota firmware with Modbus support [*here*](https://github.com/trucki-eu/fictional/tree/main/code/tasmota/).
 
 Once you have flashed the Tasmota firmware with modbus support to your ESP8266 you can log into the WebInterface to configure and test the modbus communication with the RS485 interface pcb.
 
